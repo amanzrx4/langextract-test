@@ -1,0 +1,44 @@
+Aman: Yo man, are you ok?
+Rahul: Yeah man, I’m fine. Thanks for asking. How about you?
+Aman: I’m doing good. Just finished my work for the day.
+Rahul: Nice. What were you working on?
+Aman: Some coding stuff, you know. Trying to fix bugs in my project.
+Rahul: Oh, debugging can be annoying. Did you manage to fix them?
+Aman: Yeah, most of them. There’s still one weird error left though.
+Rahul: Happens to the best of us. What project is this?
+Aman: It’s a small web app I’m building for a client.
+Rahul: Cool. Frontend or backend?
+Aman: Mostly backend, but I’m touching some frontend too.
+Rahul: Sounds interesting. I’ve been learning React lately.
+Aman: Oh really? How’s it going?
+Rahul: Pretty good. The JSX part was weird at first, but now I’m getting used to it.
+Aman: Yeah, JSX feels odd initially, but once you get it, it’s actually nice.
+Rahul: True. By the way, did you watch that new movie everyone’s talking about?
+Aman: Which one?
+Rahul: The action one… forgot the name… “Shadow Chase” or something.
+Aman: Oh, yeah! I watched it last weekend. Pretty good action scenes.
+Rahul: I’m planning to watch it this Saturday.
+Aman: Do it. It’s worth it. Just don’t expect a super deep story.
+Rahul: Haha, fair enough. I’m just going for the fights.
+Aman: Same here. By the way, how’s your family doing?
+Rahul: They’re all good. My sister just started her new job.
+Aman: Oh nice! What’s she doing?
+Rahul: She’s working as a graphic designer for a startup.
+Aman: That’s awesome. Startups can be fun and fast-paced.
+Rahul: Yeah, she’s really enjoying it so far.
+Aman: Good to hear. You thinking of changing jobs anytime soon?
+Rahul: Maybe next year. I want to get a bit more experience first.
+Aman: Makes sense. Experience always helps.
+Rahul: Yeah. So, any weekend plans?
+Aman: Not really. Might just relax, maybe play some games.
+Rahul: Oh, what games are you into these days?
+Aman: Mostly strategy games. You?
+Rahul: I’ve been playing some open-world RPGs.
+Aman: Nice. Those can eat up a lot of hours though.
+Rahul: Tell me about it. I once played till 3 a.m. without realizing it.
+Aman: Haha, been there. Gaming time moves differently.
+Rahul: Exactly. Hey, we should do a co-op game sometime.
+Aman: Yeah, that would be fun. Let’s plan it for next weekend.
+Rahul: Deal. I’ll bring the snacks.
+Aman: Perfect. And I’ll set up the game.
+Rahul: Sounds like a plan.
