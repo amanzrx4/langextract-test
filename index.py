@@ -1,8 +1,9 @@
 import langextract as lx
 
-from langextract.data import Document
 from dotenv import load_dotenv
 import os
+
+from loader import load_file_as_document
 
 load_dotenv()
 
@@ -10,10 +11,16 @@ load_dotenv()
 api_key = os.getenv("GEMINI_API_KEY")
 
 
+try:
+    doc = load_file_as_document("input.pdf")  
+   
+except Exception as e:
+    print(f"Error loading document: {e}")
+    exit(1)
 
 
-with open("input.txt", "r", encoding="utf-8") as f:
-    text_content = f.read()
+# with open("input.txt", "r", encoding="utf-8") as f:
+#     text_content = f.read()
 
 
 examples = [
@@ -62,7 +69,7 @@ For each extraction, provide meaningful attributes to give context
 
 
 # The input text to be processed
-input_text = Document(text=text_content)
+input_text = doc
 
 # Run the extraction
 result = lx.extract(
@@ -73,10 +80,14 @@ result = lx.extract(
     # model_id="gemini-2.0-flash",
     api_key=api_key,
 )
+
+print("[LOG] Converting generator to list (this may take time)...")
+
 result = list(result)
 
+
 lx.io.save_annotated_documents(
-    result, output_name="extraction_results-2.jsonl", output_dir="results"
+    result, output_name="extraction_results-3.jsonl", output_dir="results"
 )
 
 
